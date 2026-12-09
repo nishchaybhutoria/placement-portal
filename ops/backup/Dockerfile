@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Base tags here are moving, not digest-pinned, so a rebuild normally picks up
 # Alpine's security fixes on its own. What it cannot pick up is a fix published
